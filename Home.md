@@ -6,9 +6,9 @@ In this wiki, the reader will learn how to use Spring.
 
   ### What is Spring?
 
-    Spring is the most popular framework for java virtual machine. It's strong community of supporters and committers. Its 
-  utility grows exponentially once user understands its inner working because it allows user to build application using the 
-  framework as it was designed.
+- Spring is the most popular framework for java virtual machine
+- It's strong community of supporters and committers
+- Its utility grows exponentially once user understands its inner working because it allows user to build application using the framework as it was designed.
 
   ### What users should know
 
@@ -16,7 +16,7 @@ In this wiki, the reader will learn how to use Spring.
 
    **What user will require**
 
-      - Java 11
-      - JDK (it could be openJDK or oracleJDK)
-      - Basic language knowledge
-      - Java IDE
+    - Java 11
+    - JDK (it could be openJDK or oracleJDK)
+    - Basic language knowledge
+    - Java IDE
