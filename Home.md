@@ -14,7 +14,7 @@ In this wiki, the reader will learn how to use Spring.
 
     Spring framework itself is written in Java and was designed for JBM. Java will be used as a development language.
 
-   **What user will require**
+   **User will require:**
 
     - Java 11
     - JDK (it could be openJDK or oracleJDK)
