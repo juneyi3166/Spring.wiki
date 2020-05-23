@@ -8,5 +8,4 @@
   - Spring is fully capable of of supporting internet focused applications
 - Spring is really lightweight
   - The way the projects are broken apart to optimize workflow, it really is light weight. 
-- Spring is unobtrusive
-  - 
+
