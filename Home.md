@@ -14,9 +14,21 @@ In this wiki, the reader will learn how to use Spring.
 
     Spring framework itself is written in Java and was designed for JBM. Java will be used as a development language.
 
-   **User will require:**
+  ## Users should...
+    - Be comfortable with java
+    - Be experienced with Servlet JSP API
+    - know Spring Core fundamental - Beans, autowriring, annotations
+    - know Spring Boot
+    - Spring JPA for database code - optional]
+    - Basic of RESRful services
+    - Primary knowledge of HTML or CSS
 
-    - Java 11
-    - JDK (it could be openJDK or oracleJDK)
-    - Basic language knowledge
-    - Java IDE
+  ## **User will require:**
+
+    - JDK 8 - 12
+    - Spring Framework 5.1
+    - Spring Boot 2.1
+    - Intellij Community Edition latest version
+    - MySQL server or any other database server
+    - Google Chrome latest versions
+    - Postman tool to test RESTful web services
