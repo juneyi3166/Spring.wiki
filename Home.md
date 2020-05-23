@@ -4,9 +4,9 @@ In this wiki, the reader will learn how to use Spring.
 
 # Introduction:
 
-  # Overview
+  ## Overview
 
-  ## What is Spring?
+  ### What is Spring?
   - Spring is the most popular open source framework for java virtual machine
     - Since it's open source, the developers from all around the world can answer user's questions.
     - Those developers can share their opinions and help users to create better codes.
